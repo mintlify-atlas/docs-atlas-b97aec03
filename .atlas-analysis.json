@@ -1,0 +1,217 @@
+{
+  "projectType": "framework",
+  "projectName": "Agent Orchestrator",
+  "projectDescription": "Orchestration framework for managing parallel AI coding agents across any runtime, repo, and issue tracker.",
+  "theme": "aspen",
+  "primaryColor": "#848c84",
+  "lightColor": "#161616",
+  "darkColor": "#e1e3df",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/sessions",
+              "concepts/plugins",
+              "concepts/workflows"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/overview",
+              "configuration/projects",
+              "configuration/reactions",
+              "configuration/notifications"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/spawning-agents",
+              "guides/managing-sessions",
+              "guides/auto-reactions",
+              "guides/multi-project",
+              "guides/custom-workflows"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CLI Reference",
+        "groups": [
+          {
+            "group": "Commands",
+            "pages": [
+              "cli/overview",
+              "cli/init",
+              "cli/start-stop",
+              "cli/spawn",
+              "cli/status",
+              "cli/session",
+              "cli/send",
+              "cli/dashboard"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Plugins",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "plugins/overview",
+              "plugins/creating-plugins"
+            ]
+          },
+          {
+            "group": "Runtime Plugins",
+            "pages": [
+              "plugins/runtime/tmux",
+              "plugins/runtime/process"
+            ]
+          },
+          {
+            "group": "Agent Plugins",
+            "pages": [
+              "plugins/agent/claude-code",
+              "plugins/agent/codex",
+              "plugins/agent/aider",
+              "plugins/agent/opencode"
+            ]
+          },
+          {
+            "group": "Workspace Plugins",
+            "pages": [
+              "plugins/workspace/worktree",
+              "plugins/workspace/clone"
+            ]
+          },
+          {
+            "group": "Tracker Plugins",
+            "pages": [
+              "plugins/tracker/github",
+              "plugins/tracker/linear"
+            ]
+          },
+          {
+            "group": "SCM Plugins",
+            "pages": [
+              "plugins/scm/github"
+            ]
+          },
+          {
+            "group": "Notifier Plugins",
+            "pages": [
+              "plugins/notifier/desktop",
+              "plugins/notifier/slack",
+              "plugins/notifier/webhook",
+              "plugins/notifier/composio"
+            ]
+          },
+          {
+            "group": "Terminal Plugins",
+            "pages": [
+              "plugins/terminal/iterm2",
+              "plugins/terminal/web"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Types",
+            "pages": [
+              "api/session",
+              "api/runtime",
+              "api/agent",
+              "api/workspace",
+              "api/tracker",
+              "api/scm",
+              "api/notifier",
+              "api/terminal"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "api/lifecycle-manager",
+              "api/session-manager",
+              "api/event-bus",
+              "api/config-loader"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Additional Resources",
+            "pages": [
+              "resources/troubleshooting",
+              "resources/examples",
+              "resources/contributing",
+              "resources/changelog"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Plugin-based architecture with 8 swappable plugin slots",
+    "Parallel agent orchestration with git worktree isolation",
+    "Auto-reactions to CI failures and review comments",
+    "Multi-runtime support (tmux, Docker, Kubernetes)",
+    "Multi-agent support (Claude Code, Codex, Aider, OpenCode)",
+    "Multi-tracker support (GitHub, Linear)",
+    "Push notifications for human judgment points",
+    "Web dashboard and CLI interface",
+    "Session lifecycle management",
+    "Event-driven architecture"
+  ],
+  "publicApiSurface": [
+    "ao init - Initialize configuration for a project",
+    "ao start - Start orchestrator and dashboard",
+    "ao stop - Stop orchestrator",
+    "ao spawn <project> [issue] - Spawn a new agent session",
+    "ao batch-spawn - Spawn multiple agents from issue list",
+    "ao status - Show overview of all sessions",
+    "ao session ls - List all sessions",
+    "ao session kill <session> - Kill a session",
+    "ao session restore <session> - Restore a terminated session",
+    "ao send <session> <message> - Send instructions to agent",
+    "ao dashboard - Open web dashboard",
+    "ao open <session> - Open session in terminal",
+    "Runtime interface - Plugin for execution environments",
+    "Agent interface - Plugin for AI coding tools",
+    "Workspace interface - Plugin for code isolation",
+    "Tracker interface - Plugin for issue tracking",
+    "SCM interface - Plugin for source control and PRs",
+    "Notifier interface - Plugin for notifications",
+    "Terminal interface - Plugin for human interaction",
+    "PluginModule<T> - Generic plugin module structure",
+    "Session - Core session type",
+    "SessionSpawnConfig - Configuration for spawning sessions",
+    "LifecycleManager - Core lifecycle orchestration service",
+    "SessionManager - Session CRUD operations",
+    "EventBus - Event subscription and publishing",
+    "ConfigLoader - YAML configuration loading and validation"
+  ]
+}
