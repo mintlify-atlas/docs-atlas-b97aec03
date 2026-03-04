@@ -79,6 +79,8 @@
               "cli/status",
               "cli/session",
               "cli/send",
+              "cli/open",
+              "cli/review-check",
               "cli/dashboard"
             ]
           }

@@ -144,6 +144,19 @@ The orchestrator executes this workflow:
 
 Agent Orchestrator is built as a TypeScript monorepo using pnpm workspaces:
 
+```text
+packages/
+  core/          — @composio/ao-core (types, config, core services)
+  cli/           — @composio/ao-cli (the `ao` command)
+  web/           — @composio/ao-web (Next.js dashboard)
+  plugins/
+    runtime-*/    — Runtime plugins (tmux, process, docker)
+    agent-*/      — Agent plugins (claude-code, codex, aider)
+    workspace-*/  — Workspace plugins (worktree, clone)
+    tracker-*/    — Tracker plugins (github, linear)
+    scm-*/        — SCM plugins (github PR/CI/review)
+    notifier-*/   — Notifier plugins (desktop, slack, webhook)
+    terminal-*/   — Terminal plugins (iterm2, web)
 ```
 packages/
   core/          — @composio/ao-core (types, config, core services)

@@ -7,11 +7,15 @@ The `ao` CLI is the primary interface for managing Agent Orchestrator. It provid
 
 ## Installation
 
-Install Agent Orchestrator via npm:
+Agent Orchestrator is installed from source:
 
 ```bash
-npm install -g @composio/agent-orchestrator
+git clone https://github.com/ComposioHQ/agent-orchestrator.git
+cd agent-orchestrator
+bash scripts/setup.sh
 ```
+
+The `ao` CLI will be available in your PATH after installation.
 
 ## Basic Usage
 
@@ -72,6 +76,14 @@ ao <command> [arguments] [options]
   
   <Card title="send" icon="paper-plane" href="/cli/send">
     Send messages to running sessions
+  </Card>
+  
+  <Card title="open" icon="window" href="/cli/open">
+    Open sessions in terminal tabs
+  </Card>
+  
+  <Card title="review-check" icon="check-circle" href="/cli/review-check">
+    Check PRs for review comments
   </Card>
   
   <Card title="dashboard" icon="browser" href="/cli/dashboard">
