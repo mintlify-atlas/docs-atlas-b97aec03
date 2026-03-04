@@ -1,122 +1,194 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Agent Orchestrator",
+  "theme": "aspen",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#848c84",
+    "light": "#161616",
+    "dark": "#e1e3df"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "https://media.brand.dev/bb5d197a-dd44-4526-907e-554732efe912.png",
+  "logo": {
+    "light": "https://media.brand.dev/0de56527-bd3c-4df0-b2df-c9088f0e017c.png",
+    "dark": "https://media.brand.dev/0de56527-bd3c-4df0-b2df-c9088f0e017c.png"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/ComposioHQ/agent-orchestrator"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/ComposioHQ/agent-orchestrator"
+    }
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Documentation",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Get Started",
             "pages": [
-              "index",
+              "introduction",
               "quickstart",
-              "development"
+              "installation"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Core Concepts",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "concepts/architecture",
+              "concepts/sessions",
+              "concepts/plugins",
+              "concepts/workflows"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Configuration",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "configuration/overview",
+              "configuration/projects",
+              "configuration/reactions",
+              "configuration/notifications"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Guides",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "guides/spawning-agents",
+              "guides/managing-sessions",
+              "guides/auto-reactions",
+              "guides/multi-project",
+              "guides/custom-workflows"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "CLI Reference",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Commands",
             "pages": [
-              "api-reference/introduction"
+              "cli/overview",
+              "cli/init",
+              "cli/start-stop",
+              "cli/spawn",
+              "cli/status",
+              "cli/session",
+              "cli/send",
+              "cli/dashboard"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Plugins",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "plugins/overview",
+              "plugins/creating-plugins"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Runtime Plugins",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "plugins/runtime/tmux",
+              "plugins/runtime/process"
+            ]
+          },
+          {
+            "group": "Agent Plugins",
+            "pages": [
+              "plugins/agent/claude-code",
+              "plugins/agent/codex",
+              "plugins/agent/aider",
+              "plugins/agent/opencode"
+            ]
+          },
+          {
+            "group": "Workspace Plugins",
+            "pages": [
+              "plugins/workspace/worktree",
+              "plugins/workspace/clone"
+            ]
+          },
+          {
+            "group": "Tracker Plugins",
+            "pages": [
+              "plugins/tracker/github",
+              "plugins/tracker/linear"
+            ]
+          },
+          {
+            "group": "SCM Plugins",
+            "pages": [
+              "plugins/scm/github"
+            ]
+          },
+          {
+            "group": "Notifier Plugins",
+            "pages": [
+              "plugins/notifier/desktop",
+              "plugins/notifier/slack",
+              "plugins/notifier/webhook",
+              "plugins/notifier/composio"
+            ]
+          },
+          {
+            "group": "Terminal Plugins",
+            "pages": [
+              "plugins/terminal/iterm2",
+              "plugins/terminal/web"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Types",
+            "pages": [
+              "api/session",
+              "api/runtime",
+              "api/agent",
+              "api/workspace",
+              "api/tracker",
+              "api/scm",
+              "api/notifier",
+              "api/terminal"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "api/lifecycle-manager",
+              "api/session-manager",
+              "api/event-bus",
+              "api/config-loader"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Additional Resources",
+            "pages": [
+              "resources/troubleshooting",
+              "resources/examples",
+              "resources/contributing",
+              "resources/changelog"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    ]
   }
 }
